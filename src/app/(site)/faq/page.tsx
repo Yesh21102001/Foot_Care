@@ -5,7 +5,7 @@ import { Layout } from "../../../components/Layout";
 const questions = [
   {
     q: "What is foot reflexology?",
-    a: "A complementary wellness practice in which a practitioner applies pressure to specific areas of the feet. It is traditionally associated with different body areas and is often chosen as a relaxing foot-focused experience.",
+    a: "A complementary wellness practice in which a therapist applies pressure to specific areas of the feet. It is traditionally associated with different body areas and is often chosen as a relaxing foot-focused experience.",
   },
   {
     q: "How is reflexology different from a regular foot massage?",
@@ -17,7 +17,7 @@ const questions = [
   },
   {
     q: "How long does a session take?",
-    a: "FOOT CARE offers different treatment durations. Please view the treatment menu or ask your chosen branch for current availability.",
+    a: "FOOT CARE offers different therapy durations. Please view the therapy menu or ask your chosen branch for current availability.",
   },
   {
     q: "What product is used during massage?",
@@ -57,15 +57,11 @@ const questions = [
   },
   {
     q: "Can I use a prepaid package at another branch?",
-    a: "Please confirm package acceptance and terms with the branch before booking.",
+    a: "Yes, you can take services at any of our Foot Care branches with a prior appointment.",
   },
   {
     q: "What if I need to cancel or reschedule?",
     a: "Please contact the branch as early as possible. The branch will confirm the cancellation and rescheduling window.",
-  },
-  {
-    q: "Is parking available?",
-    a: "Parking varies by branch. Check the individual location page for current information.",
   },
 ];
 

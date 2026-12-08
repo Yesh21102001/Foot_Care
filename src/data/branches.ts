@@ -24,28 +24,15 @@ export type Branch = {
   social?: Partial<Record<SocialKey, string>>;
 };
 
-// PLACEHOLDER social links: these go to each site's home page. Replace with each branch's own pages.
-const PLACEHOLDER_SOCIAL: Branch["social"] = {
-  facebook: "https://www.facebook.com/",
-  instagram: "https://www.instagram.com/",
-  youtube: "https://www.youtube.com/",
-};
-
-// PLACEHOLDER DATA (dummy branch names, matched to each branch's state): replace with your real branches (name, country, state, address, phone, email, optional mapUrl and social).
+// The four FOOT CARE branches. Address, phone and email still say "Add ... here": replace them when the client's details arrive.
 // The Country and State dropdowns on the Locations page are built from the country and state of each branch below.
-export const BRANCHES: Branch[] = [
-  {
-    name: "FOOT CARE Honolulu",
-    country: "United States",
-    state: "Hawaii",
-    address: "1901 Thornridge Cir. Shiloh, Hawaii 81063",
-    phone: "+629 555-0129",
-    email: "main@example.com",
-    social: PLACEHOLDER_SOCIAL,
-  },
-  { name: "FOOT CARE Hyderabad", country: "India", state: "Telangana", address: "Add address here", phone: "Add phone here", email: "branch2@example.com", social: PLACEHOLDER_SOCIAL },
-  { name: "FOOT CARE Warangal", country: "India", state: "Telangana", address: "Add address here", phone: "Add phone here", email: "branch3@example.com", social: PLACEHOLDER_SOCIAL },
-  { name: "FOOT CARE Bengaluru", country: "India", state: "Karnataka", address: "Add address here", phone: "Add phone here", email: "branch4@example.com", social: PLACEHOLDER_SOCIAL },
-  { name: "FOOT CARE Dubai Marina", country: "United Arab Emirates", state: "Dubai", address: "Add address here", phone: "Add phone here", email: "branch5@example.com", social: PLACEHOLDER_SOCIAL },
-  { name: "FOOT CARE Maui", country: "United States", state: "Hawaii", address: "Add address here", phone: "Add phone here", email: "branch6@example.com", social: PLACEHOLDER_SOCIAL },
-];
+const branch = (city: string): Branch => ({
+  name: `FOOT CARE ${city}`,
+  country: "India",
+  state: "Andhra Pradesh",
+  address: "Add address here",
+  phone: "Add phone here",
+  email: "Add email here",
+});
+
+export const BRANCHES: Branch[] = [branch("Tirupati"), branch("Tadepalli"), branch("Guntur"), branch("Bhimavaram")];

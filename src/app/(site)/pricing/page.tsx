@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PageHeading } from "../../../components/Blocks";
 import { Layout } from "../../../components/Layout";
 import { PackageCards } from "../../../components/PackageCards";
+import { SessionPricingTable } from "../../../components/SessionPricingTable";
 import { TreatmentPicker } from "../../../components/TreatmentPicker";
 
 // Reference prices: confirm with the client before launch.
@@ -34,6 +35,12 @@ export default function Pricing() {
       <section className="section section-alt pkg-section">
         <div className="container">
           <PackageCards />
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <SessionPricingTable />
         </div>
       </section>
 

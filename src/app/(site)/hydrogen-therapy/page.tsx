@@ -45,17 +45,6 @@ const METHODS = [
       "This method is being investigated in clinical research for its potential biological effects.",
     ],
   },
-  {
-    title: "Hydrogen-Rich Water",
-    text: [
-      "Hydrogen-rich water is drinking water containing dissolved molecular hydrogen.",
-      "Specially designed hydrogen water generators and bottles are used to produce hydrogen-enriched water.",
-    ],
-  },
-  {
-    title: "Hydrogen-Based Wellness Applications",
-    text: ["Research and product development also explore hydrogen delivery through specialised water-based and topical applications."],
-  },
 ];
 
 const BENEFITS = [
@@ -247,25 +236,35 @@ export default function HydrogenTherapy() {
       </section>
 
       {/* 3. Text left, photo right */}
-      <PhotoSection
-        image="/images/hydrogen/second-photo.webp"
-        alt="Illustration of a molecular hydrogen (H2) molecule above a relaxing guest"
-        kicker="Background"
-        heading="Understanding Oxidative Stress"
-        textFirst
-        tinted
-      >
-        <p>
-          Our bodies naturally produce reactive oxygen species (ROS) during normal metabolic activities. Environmental
-          factors, lifestyle habits, and other biological processes can also contribute to oxidative stress.
-        </p>
-        <p>
-          Oxidative stress occurs when the production of reactive oxygen species exceeds the body&apos;s antioxidant
-          defence capacity.
-        </p>
-        <p>This imbalance is associated with cellular damage and is being studied in connection with several health conditions.</p>
-        <p>Researchers are exploring whether molecular hydrogen may help regulate oxidative stress through its antioxidant properties.</p>
-      </PhotoSection>
+      <section className="hy-stress">
+        <div className="container hy-stress-grid">
+          <div className="hy-stress-head">
+            <span className="hy-stress-kicker">Background</span>
+            <h2>Understanding Oxidative Stress</h2>
+          </div>
+          <div className="hy-stress-body">
+            <p className="hy-stress-lead">
+              Our bodies naturally produce reactive oxygen species (ROS) during normal metabolic activities.
+              Environmental factors, lifestyle habits, and other biological processes can also contribute to oxidative
+              stress.
+            </p>
+            <ul className="hy-stress-line">
+              <li>
+                Oxidative stress occurs when the production of reactive oxygen species exceeds the body&apos;s antioxidant
+                defence capacity.
+              </li>
+              <li>
+                This imbalance is associated with cellular damage and is being studied in connection with several health
+                conditions.
+              </li>
+            </ul>
+            <p className="hy-stress-callout">
+              Researchers are exploring whether molecular hydrogen may help regulate oxidative stress through its
+              antioxidant properties.
+            </p>
+          </div>
+        </div>
+      </section>
 
       {/* 4. Plain text */}
       <section className="hy-block">
