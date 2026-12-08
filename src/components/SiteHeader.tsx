@@ -11,7 +11,7 @@ type Group = { label: string; items: Item[] };
 type NavEntry = Item | Group;
 
 const services: Item[] = [
-  { href: "/pricing", label: "Reflexology & Molecular Hydrogen Therapy" },
+  { href: "/pricing", label: "Menu & Pricing" },
   { href: "/reflexology", label: "Foot Reflexology" },
   { href: "/intelligent-wellness", label: "Intelligent Wellness Experience" },
   { href: "/hydrogen-therapy", label: "Molecular Hydrogen Therapy" },

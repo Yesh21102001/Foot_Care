@@ -8363,235 +8363,21 @@ body .sf-phone strong {
   font-family: var(--brand-serif) !important;
 }
 
-/* Session pricing selector (pricing page) */
-.fc-site .spx {
-  max-width: 960px;
-  margin: 0 auto;
-  color: var(--color-evergreen);
-}
-
-.fc-site .spx-tabs {
+/* Intelligent Wellness Screening card (pricing page) */
+.fc-site .ws-card {
   display: flex;
-  gap: 6px;
-  width: fit-content;
-  max-width: 100%;
-  margin: 0 auto 28px;
-  padding: 6px;
-  overflow-x: auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 36px 40px;
   background: var(--color-white);
   border: 1px solid var(--color-alabaster);
-  border-radius: 999px;
-  scrollbar-width: none;
-}
-
-.fc-site .spx-tabs::-webkit-scrollbar {
-  display: none;
-}
-
-.fc-site .spx-tab {
-  flex-shrink: 0;
-  padding: 12px 24px;
-  border: 0;
-  border-radius: 999px;
-  background: transparent;
-  color: var(--color-text-muted);
-  font: inherit;
-  font-size: 15px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 200ms ease, color 200ms ease;
-}
-
-.fc-site .spx-tab:hover {
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(11, 38, 34, 0.06);
   color: var(--color-evergreen);
 }
 
-.fc-site .spx-tab.is-active {
-  background: var(--color-evergreen);
-  color: var(--color-white);
-}
-
-.fc-site .spx-panel {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  overflow: hidden;
-  background: var(--color-white);
-  border: 1px solid var(--color-alabaster);
-  border-radius: 28px;
-  box-shadow: 0 18px 50px rgba(11, 38, 34, 0.08);
-  animation: spx-in 260ms ease-out;
-}
-
-@keyframes spx-in {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.fc-site .spx-info {
-  padding: 44px 40px;
-}
-
-.fc-site .spx-panel .spx-title {
-  margin: 0;
-  font-size: 30px;
-  line-height: 1.2;
-  color: var(--color-evergreen);
-}
-
-.fc-site .spx-details {
-  margin: 14px 0 0;
-  font-size: 16px;
-  line-height: 1.6;
-  color: var(--color-text-muted);
-}
-
-.fc-site .spx-durations {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 32px;
-}
-
-.fc-site .spx-chip {
-  padding: 10px 22px;
-  border: 1.5px solid rgba(11, 38, 34, 0.25);
-  border-radius: 999px;
-  background: transparent;
-  color: var(--color-evergreen);
-  font: inherit;
-  font-size: 15px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 200ms ease, border-color 200ms ease;
-}
-
-.fc-site .spx-chip:hover {
-  border-color: var(--color-evergreen);
-}
-
-.fc-site .spx-chip.is-active {
-  background: var(--color-celadon);
-  border-color: var(--color-celadon);
-}
-
-.fc-site .spx-price-box {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  padding: 44px 40px;
-  background: var(--color-evergreen);
-  color: var(--color-white);
-}
-
-.fc-site .spx-price-label {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--color-celadon);
-}
-
-.fc-site .spx-price {
-  margin-top: 10px;
-  font-size: 56px;
-  font-weight: 700;
-  line-height: 1;
-}
-
-.fc-site .spx-price-duration {
-  margin-top: 8px;
-  font-size: 16px;
-  opacity: 0.8;
-}
-
-.fc-site .spx-add {
-  margin-top: 28px;
-  padding: 14px 28px;
-  border: 0;
-  border-radius: 999px;
-  background: var(--color-celadon);
-  color: var(--color-evergreen);
-  font: inherit;
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background 200ms ease;
-}
-
-.fc-site .spx-add:hover {
-  background: var(--color-white);
-}
-
-@media (max-width: 760px) {
-  .fc-site .spx-tabs {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 4px;
-    width: 100%;
-    margin-bottom: 20px;
-    padding: 4px;
-    overflow: visible;
-    border-radius: 20px;
-  }
-
-  .fc-site .spx-tab {
-    padding: 10px 6px;
-    border-radius: 16px;
-    font-size: 13px;
-    line-height: 1.25;
-    text-align: center;
-  }
-
-  .fc-site .spx-panel {
-    grid-template-columns: 1fr;
-    border-radius: 22px;
-  }
-
-  .fc-site .spx-info,
-  .fc-site .spx-price-box {
-    padding: 28px 22px;
-  }
-
-  .fc-site .spx-panel .spx-title {
-    font-size: 24px;
-  }
-
-  .fc-site .spx-price {
-    font-size: 46px;
-  }
-
-  .fc-site .spx-add {
-    width: 100%;
-  }
-}
-
-/* Understanding oxidative stress (hydrogen therapy page) */
-.fc-site .hy-stress {
-  padding: 96px 0;
-  background: #e6ebe5;
-  color: var(--color-evergreen);
-}
-
-.fc-site .hy-stress-grid {
-  display: grid;
-  grid-template-columns: 5fr 7fr;
-  gap: 64px;
-  align-items: start;
-}
-
-.fc-site .hy-stress-head {
-  position: sticky;
-  top: 120px;
-}
-
-.fc-site .hy-stress-kicker {
+.fc-site .ws-eyebrow {
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -8599,91 +8385,83 @@ body .sf-phone strong {
   color: var(--color-text-muted);
 }
 
-.fc-site .hy-stress-head h2 {
-  margin: 14px 0 0;
-  font-size: clamp(36px, 4.6vw, 56px);
-  line-height: 1.08;
-}
-
-.fc-site .hy-stress-lead {
-  margin: 0;
-  font-size: 22px;
-  line-height: 1.55;
+.fc-site .ws-info h2 {
+  margin: 10px 0 8px;
+  font-size: clamp(26px, 3vw, 36px);
   color: var(--color-evergreen);
 }
 
-.fc-site .hy-stress-line {
-  position: relative;
-  margin: 32px 0;
-  padding: 0 0 0 36px;
-  list-style: none;
-}
-
-.fc-site .hy-stress-line::before {
-  content: "";
-  position: absolute;
-  left: 6px;
-  top: 10px;
-  bottom: 10px;
-  width: 2px;
-  background: var(--color-celadon);
-}
-
-.fc-site .hy-stress-line li {
-  position: relative;
-  font-size: 17px;
-  line-height: 1.65;
+.fc-site .ws-info p {
+  margin: 0;
+  font-size: 16px;
   color: var(--color-text-muted);
 }
 
-.fc-site .hy-stress-line li + li {
-  margin-top: 28px;
+.fc-site .ws-side {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
 }
 
-.fc-site .hy-stress-line li::before {
-  content: "";
-  position: absolute;
-  left: -36px;
-  top: 8px;
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: var(--color-evergreen);
-  border: 3px solid #e6ebe5;
-  box-sizing: border-box;
-  box-shadow: 0 0 0 2px var(--color-celadon);
+.fc-site .ws-duration {
+  padding: 8px 16px;
+  border: 1px solid rgba(11, 38, 34, 0.25);
+  border-radius: 999px;
+  font-size: 14px;
+  white-space: nowrap;
 }
 
-.fc-site .hy-stress-callout {
-  margin: 0;
-  padding: 26px 30px;
+.fc-site .ws-price {
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--color-evergreen);
+}
+
+.fc-site .ws-book {
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 999px;
   background: var(--color-evergreen);
-  border-radius: 20px;
-  font-size: 18px;
-  line-height: 1.6;
   color: var(--color-white);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
 }
 
-@media (max-width: 900px) {
-  .fc-site .hy-stress {
-    padding: 56px 0;
+.fc-site .ws-book:hover {
+  background: #1b4a42;
+}
+
+@media (max-width: 800px) {
+  .fc-site .ws-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 26px 22px;
   }
 
-  .fc-site .hy-stress-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
+  .fc-site .ws-side {
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 14px 18px;
   }
 
-  .fc-site .hy-stress-head {
-    position: static;
+  .fc-site .ws-book {
+    width: 100%;
   }
+}
 
-  .fc-site .hy-stress-lead {
-    font-size: 19px;
-  }
+.fc-site .pkg-intro {
+  max-width: 640px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
 
-  .fc-site .hy-stress-callout {
-    padding: 20px 22px;
-    font-size: 17px;
-  }
+.fc-site .pkg-intro h2 {
+  margin: 0 0 10px;
+}
+
+.fc-site .pkg-intro p {
+  margin: 0;
+  color: var(--color-text-muted);
 }
