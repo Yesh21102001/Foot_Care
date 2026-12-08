@@ -41,7 +41,6 @@ export function TreatmentPicker({ treatments }: { treatments: Treatment[] }) {
           );
         })}
       </div>
-      <p className="tp-note">Prices are confirmed at your chosen branch before you book.</p>
       </div>
 
       <div className="tp-card" key={selected}>
