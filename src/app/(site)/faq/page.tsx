@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import { PageHeading } from "../../../components/Blocks";
+import { JsonLd } from "../../../components/JsonLd";
 import { Layout } from "../../../components/Layout";
+import { faqJsonLd } from "../../../lib/structured-data";
 
 const questions = [
   {
@@ -65,14 +68,17 @@ const questions = [
   },
 ];
 
-export const metadata: Metadata = {
-  title: "FAQ",
-  description: "Answers to common questions about booking, therapies and what to expect at Foot Care.",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/faq",
+  title: "FAQs – Booking, Therapies & What to Expect",
+  description:
+    "Answers to common questions about foot reflexology, booking, same-gender therapists, prepaid packages and what to expect at Foot Care.",
+});
 
 export default function Faq() {
   return (
     <Layout>
+      <JsonLd data={faqJsonLd(questions)} />
       <PageHeading title="Frequently asked questions" crumbs={[{ label: "Home", href: "/" }, { label: "FAQ" }]} maxWidth={820} />
 
       <section className="section">

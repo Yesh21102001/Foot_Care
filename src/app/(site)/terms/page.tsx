@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import { ArrowButton } from "../../../components/ArrowButton";
 import { PageHeading } from "../../../components/Blocks";
 import { Layout } from "../../../components/Layout";
 
 // Placeholder until the approved terms are supplied. No legal wording is written here on purpose.
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: "/terms",
   title: "Terms & Conditions",
-  description: "FOOT CARE terms and conditions.",
-};
+  description:
+    "The terms and conditions for using the Foot Care website and booking services.",
+});
 
 export default function Terms() {
   return (

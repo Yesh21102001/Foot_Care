@@ -2,6 +2,8 @@ import Link from "next/link";
 import { ArrowButton } from "./ArrowButton";
 import { BookingButton } from "./BookingButton";
 import type { ReactNode } from "react";
+import { JsonLd } from "./JsonLd";
+import { breadcrumbJsonLd } from "../lib/structured-data";
 
 // Hero photo. Replace with a massage or spa photo when you have one.
 const HERO_IMAGE = "/images/hero-massage.jpg";
@@ -129,6 +131,7 @@ export function PageHeading({
 }) {
   return (
     <section className="page-heading">
+      <JsonLd data={breadcrumbJsonLd(crumbs)} />
       <div className="container" style={maxWidth ? { maxWidth } : undefined}>
         <nav className="breadcrumb" aria-label="Breadcrumb">
           <ol>

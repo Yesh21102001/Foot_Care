@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArrowButton } from "../../../components/ArrowButton";
@@ -52,10 +53,12 @@ function TextBlock({ heading, tinted = false, className = "", children }: { head
   );
 }
 
-export const metadata: Metadata = {
-  title: "About Us",
-  description: "FOOT CARE brings together massage therapy, traditional reflexology and carefully selected wellness experiences in a calm, professional setting.",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/about-us",
+  title: "About Us – Reflexology & Wellness",
+  description:
+    "About Foot Care: trained therapists, traditional reflexology and carefully selected wellness experiences in a calm, professional setting.",
+});
 
 export default function AboutUs() {
   return (

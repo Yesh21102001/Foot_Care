@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import { Layout } from "../components/Layout";
+import { pageMetadata } from "../lib/seo";
 import { HomeHero } from "../components/HomeHero";
 import { WhoWeAre } from "../components/WhoWeAre";
 import { HomeServices } from "../components/HomeServices";
@@ -9,6 +11,13 @@ import { HomeHowItWorks } from "../components/HomeHowItWorks";
 import { HomePackages } from "../components/HomePackages";
 import { HomeTestimonials } from "../components/HomeTestimonials";
 import { Preloader } from "../components/Preloader";
+
+export const metadata: Metadata = pageMetadata({
+  path: "/",
+  title: "Foot Care: Foot Reflexology & Hydrogen Therapy, Andhra Pradesh",
+  description:
+    "Foot reflexology, molecular hydrogen therapy and wellness screening in Tirupati, Guntur, Tadepalli and Bhimavaram. Book your Foot Care session today.",
+});
 
 export default function Home() {
   return (

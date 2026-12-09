@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import { ArrowButton } from "../../../components/ArrowButton";
 import { PageHeading } from "../../../components/Blocks";
 import { StaticForm } from "../../../components/StaticForm";
@@ -6,10 +7,12 @@ import { Layout } from "../../../components/Layout";
 import { Icon } from "../../../components/icons/Icon";
 
 // PLACEHOLDER copy: replace with the approved franchise facts (model, support, requirements). No figures are stated here on purpose.
-export const metadata: Metadata = {
-  title: "Franchise",
-  description: "Interested in opening a FOOT CARE branch? Read the franchise overview and send us your enquiry.",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/franchise",
+  title: "Franchise Enquiry",
+  description:
+    "Interested in opening a Foot Care branch? Read the franchise overview and send us your enquiry.",
+});
 
 export default function Franchise() {
   return (

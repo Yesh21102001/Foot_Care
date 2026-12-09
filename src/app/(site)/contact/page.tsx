@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import Link from "next/link";
 import { ArrowButton } from "../../../components/ArrowButton";
 import { PageHeading } from "../../../components/Blocks";
@@ -14,10 +15,12 @@ const HOURS = "Service centre appointments: 10:30 AM – 8:45 PM";
 
 const ENQUIRY_TYPES = ["General question", "Book a session", "Franchise enquiry", "Feedback"];
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description: "Contact Foot Care: find your nearest branch, call or email our team, or send us a message.",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/contact",
+  title: "Contact Us – Book or Ask a Question",
+  description:
+    "Contact Foot Care to book a session, ask a question or send feedback. Find your nearest branch and how to reach our team.",
+});
 
 export default function Contact() {
   return (

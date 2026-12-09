@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import { PageHeading } from "../../../components/Blocks";
 import { Layout } from "../../../components/Layout";
 import { PackageCards } from "../../../components/PackageCards";
@@ -6,10 +7,12 @@ import { BookingButton } from "../../../components/BookingButton";
 import { TreatmentPicker } from "../../../components/TreatmentPicker";
 import { HYDROGEN, REFLEXOLOGY, SCREENING } from "../../../data/therapies";
 
-export const metadata: Metadata = {
-  title: "Pricing",
-  description: "Foot Care therapies, durations and prices, plus prepaid packages with extra value.",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/pricing",
+  title: "Pricing & Prepaid Packages",
+  description:
+    "Foot Care prices for foot reflexology, molecular hydrogen therapy and wellness screening, plus prepaid packages that add extra value to your balance.",
+});
 
 export default function Pricing() {
   return (

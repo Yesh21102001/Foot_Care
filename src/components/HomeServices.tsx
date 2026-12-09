@@ -182,7 +182,7 @@ export function HomeServices({ showLabel = true }: { showLabel?: boolean }) {
                     }
                   }}
                 >
-                  <Photo src={service.image} alt="" sizes="(max-width: 768px) 100vw, 60vw" />
+                  <Photo src={service.image} alt={`${service.title} at Foot Care`} sizes="(max-width: 768px) 100vw, 60vw" />
                   <div className="svc2-copy">
                     <h3>{service.title}</h3>
                     {service.text && <p>{service.text}</p>}

@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import { ArrowButton } from "../../../components/ArrowButton";
 import { PageHero } from "../../../components/Blocks";
 import { Layout } from "../../../components/Layout";
+import { JsonLd } from "../../../components/JsonLd";
+import { serviceJsonLd } from "../../../lib/structured-data";
 import { ServiceOverview } from "../../../components/ServicePage";
 
 // Customer-facing copy only. Internal supplier and compliance notes are deliberately not shown on the page.
@@ -21,14 +24,17 @@ const BENEFITS = [
   { title: "Quick & Convenient", text: "Enjoy a simple, comfortable assessment experience." },
 ];
 
-export const metadata: Metadata = {
-  title: "Intelligent Wellness Experience",
-  description: "Discover a new dimension of wellness at FOOT CARE with a technology-assisted wellness assessment.",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/intelligent-wellness",
+  title: "Intelligent Wellness Experience & Screening",
+  description:
+    "A quick, technology-assisted wellness assessment at Foot Care. Get a simple, personalised overview of selected wellness measurements.",
+});
 
 export default function IntelligentWellness() {
   return (
     <Layout>
+      <JsonLd data={serviceJsonLd({ name: "Intelligent Wellness Screening", description: "A quick, technology-assisted wellness assessment that gives a simple overview of selected wellness measurements. Not a medical diagnosis.", path: "/intelligent-wellness" })} />
       {/* Hero: text on the right over a fade from that side, so the guest on the left stays in view. */}
       <div className="fc-site home-hero-wrap iw-hero">
         <PageHero

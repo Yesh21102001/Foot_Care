@@ -1,17 +1,23 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import { PageHeading } from "../../../components/Blocks";
 import { ServiceOverview } from "../../../components/ServicePage";
 import { Layout } from "../../../components/Layout";
+import { JsonLd } from "../../../components/JsonLd";
+import { serviceJsonLd } from "../../../lib/structured-data";
 import { Photo } from "../../../components/Photo";
 
-export const metadata: Metadata = {
-  title: "Foot Reflexology",
-  description: "Foot reflexology at Foot Care: what it is, how a session works, what research says, and answers to common questions.",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/reflexology",
+  title: "Foot Reflexology in Andhra Pradesh",
+  description:
+    "Foot reflexology at Foot Care: what it is, how a session works, what research says and common questions. Book in Tirupati, Guntur, Tadepalli or Bhimavaram.",
+});
 
 export default function Reflexology() {
   return (
     <Layout>
+      <JsonLd data={serviceJsonLd({ name: "Foot Reflexology", description: "Foot reflexology: a complementary wellness practice in which a therapist applies pressure to specific areas of the feet.", path: "/reflexology" })} />
       <PageHeading
         title="Foot Reflexology"
         crumbs={[{ label: "Home", href: "/" }, { label: "Our Services", href: "/our-services" }, { label: "Reflexology" }]}

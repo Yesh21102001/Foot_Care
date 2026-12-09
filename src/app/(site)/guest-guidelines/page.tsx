@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import { Layout } from "../../../components/Layout";
 
 // Guest guidelines: a numbered index on the left (sticky on desktop) and the policy cards on the right.
@@ -78,10 +79,12 @@ const SECTIONS: { title: string; paragraphs: string[]; highlight?: boolean }[] =
   },
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: "/guest-guidelines",
   title: "Guest Guidelines & Policies",
-  description: "FOOT CARE guest guidelines: almond cream, clothing, therapists, reflexology, gender-matched therapists, consent, conduct, hygiene and privacy.",
-};
+  description:
+    "Foot Care guest guidelines: almond cream, clothing, therapists, reflexology, same-gender therapists, consent, conduct, hygiene and privacy.",
+});
 
 export default function GuestGuidelines() {
   return (

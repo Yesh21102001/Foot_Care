@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import { ArrowButton } from "../../../components/ArrowButton";
 import { PageHeading } from "../../../components/Blocks";
 import { Layout } from "../../../components/Layout";
 
 // Placeholder until the approved privacy policy is supplied. No legal wording is written here on purpose.
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: "/privacy",
   title: "Privacy Policy",
-  description: "FOOT CARE privacy policy.",
-};
+  description:
+    "How Foot Care collects, uses and protects your personal information.",
+});
 
 export default function Privacy() {
   return (

@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import type { ReactNode } from "react";
 import { ArrowButton } from "../../../components/ArrowButton";
 import { PageHero } from "../../../components/Blocks";
 import { Layout } from "../../../components/Layout";
+import { JsonLd } from "../../../components/JsonLd";
+import { faqJsonLd, serviceJsonLd } from "../../../lib/structured-data";
 import { ServiceOverview } from "../../../components/ServicePage";
 import { Icon } from "../../../components/icons/Icon";
 import { Photo } from "../../../components/Photo";
@@ -152,14 +155,17 @@ function PhotoSection({
   );
 }
 
-export const metadata: Metadata = {
-  title: "Molecular Hydrogen Therapy",
-  description: "Molecular Hydrogen Therapy is an emerging wellness technology exploring the potential applications of molecular hydrogen (H₂) in supporting the body's natural biological processes.",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/hydrogen-therapy",
+  title: "Molecular Hydrogen Therapy in Andhra Pradesh",
+  description:
+    "Molecular hydrogen therapy at Foot Care: what it is, how it works, what research suggests and what to expect. A wellness experience, not medical advice.",
+});
 
 export default function HydrogenTherapy() {
   return (
     <Layout>
+      <JsonLd data={[serviceJsonLd({ name: "Molecular Hydrogen Therapy", description: "A breathing-based wellness experience involving molecular hydrogen. An emerging area of research, not medical advice.", path: "/hydrogen-therapy" }), faqJsonLd(FAQS)]} />
       {/* Hero: same styling as the home hero (text on the left over a dark green fade). */}
       <div className="fc-site home-hero-wrap hy-hero">
         <PageHero

@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../../lib/seo";
 import { ServicePage } from "../../../components/ServicePage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: "/healthpod",
   title: "Healthpod",
-  description: "The Foot Care Healthpod: a private, calming space for focused wellness sessions.",
-};
+  description:
+    "The Foot Care Healthpod: a private, calming space for focused wellness sessions.",
+});
 
 export default function Healthpod() {
   return (
