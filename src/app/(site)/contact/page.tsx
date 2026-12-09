@@ -10,7 +10,7 @@ import { Icon } from "../../../components/icons/Icon";
 // PLACEHOLDER head-office details: replace with the real phone, email and hours.
 const PHONE = "+00 000 000 000";
 const EMAIL = "hello@example.com";
-const HOURS = "Mon–Fri 9:00–20:00, Sat 10:00–20:00";
+const HOURS = "Service centre appointments: 10:30 AM – 8:45 PM";
 
 const ENQUIRY_TYPES = ["General question", "Book a session", "Franchise enquiry", "Feedback"];
 

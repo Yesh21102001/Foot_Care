@@ -69,7 +69,6 @@ export default function Pricing() {
               <p>A quick wellness screening per guest.</p>
             </div>
             <div className="ws-side">
-              <span className="ws-duration">5–10 minutes</span>
               <span className="ws-price">₹250</span>
               <BookingButton className="ws-book">Book now</BookingButton>
             </div>

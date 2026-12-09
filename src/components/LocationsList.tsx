@@ -104,6 +104,12 @@ export function LocationsList() {
               <dt>Phone</dt>
               <dd>
                 <a href={`tel:${branch.phone.replace(/[^+\d]/g, "")}`}>{branch.phone}</a>
+                {branch.phone2 && (
+                  <>
+                    <br />
+                    <a href={`tel:${branch.phone2.replace(/[^+\d]/g, "")}`}>{branch.phone2}</a>
+                  </>
+                )}
               </dd>
               </span>
             </div>
