@@ -11,7 +11,7 @@ const REVIEWS = [
   },
   {
     name: "Client B",
-    role: "Massage guest",
+    role: "Therapy guest",
     text: "The team built a plan around my work schedule. I sleep better and feel less stressed.",
   },
   {
@@ -32,7 +32,7 @@ const REVIEWS = [
   },
   {
     name: "Client F",
-    role: "Massage guest",
+    role: "Therapy guest",
     text: "Booking was simple, the therapist was attentive, and my neck tension has eased noticeably.",
   },
 ];

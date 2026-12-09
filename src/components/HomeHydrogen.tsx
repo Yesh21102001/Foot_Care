@@ -95,7 +95,7 @@ export function HomeHydrogen() {
             ))}
           </ul>
           <p className="home-hydrogen-note hy-step" style={step(9)}>
-            It is an emerging area of research, not an established treatment for most diseases.
+            It is an emerging area of research, not an established therapy for most diseases.
           </p>
           <div className="home-hydrogen-action hy-step" style={step(10)}>
             <ArrowButton label="Learn more" href="/hydrogen-therapy" />

@@ -6,9 +6,9 @@ import { useEffect, useRef, useState } from "react";
 const PACKAGE_INCLUDES = [
   "Foot Reflexology",
   "Hand Reflexology",
-  "Head Massage",
-  "Neck & Back Massage",
-  "Arm & Shoulder Massage",
+  "Head Therapy",
+  "Neck & Back Therapy",
+  "Arm & Shoulder Therapy",
 ];
 
 // Reference prices: confirm with the client before launch.

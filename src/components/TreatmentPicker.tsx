@@ -20,7 +20,7 @@ export function TreatmentPicker({ treatments }: { treatments: Treatment[] }) {
   return (
     <div className="tp-grid">
       <div className="tp-left">
-      <div className="tp-list" role="listbox" aria-label="Choose a treatment">
+      <div className="tp-list" role="listbox" aria-label="Choose a therapy">
         {treatments.map((treatment, index) => {
           const isSelected = index === selected;
           return (
@@ -46,7 +46,7 @@ export function TreatmentPicker({ treatments }: { treatments: Treatment[] }) {
       <div className="tp-card" key={selected}>
         <div className="tp-head">
           <div>
-            <span className="tp-kicker">Treatment</span>
+            <span className="tp-kicker">Therapy</span>
             <h3 className="tp-title">{current.name}</h3>
           </div>
           <div className="tp-ring" style={{ "--p": Math.min(1, minutesOf(current.duration) / LONGEST) } as CSSProperties}>
@@ -76,7 +76,7 @@ export function TreatmentPicker({ treatments }: { treatments: Treatment[] }) {
         </div>
 
         <BookingButton className="tp-cta">
-          <span>Book this treatment</span>
+          <span>Book this therapy</span>
           <span className="tp-cta-arrow" aria-hidden="true">
             →
           </span>

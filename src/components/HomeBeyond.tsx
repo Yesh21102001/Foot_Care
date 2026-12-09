@@ -40,7 +40,7 @@ export function HomeBeyond() {
           <Photo
             className="bf-photo"
             src="/images/beyond-foot-care.webp"
-            alt="Therapist giving a guest a relaxing back and shoulder massage"
+            alt="Therapist giving a guest a relaxing back and shoulder therapy"
             sizes="(max-width: 900px) 100vw, 50vw"
           />
         </div>
@@ -52,7 +52,7 @@ export function HomeBeyond() {
             More than foot care
           </h2>
           <p className="bf-step" style={step(2)}>
-            Foot reflexology is at the heart of every FOOT CARE visit, and it can be combined with relaxing massage for
+            Foot reflexology is at the heart of every FOOT CARE visit, and it can be combined with relaxing therapy for
             other areas of the body.
           </p>
           <ul className="bf-areas" aria-label="Areas we can include">

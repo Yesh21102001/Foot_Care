@@ -2,15 +2,11 @@
 
 import { useEffect, useState, type FormEvent } from "react";
 import { BRANCHES } from "../data/branches";
+import { THERAPY_GROUPS } from "../data/therapies";
 
-// PLACEHOLDER DATA: replace with your real branches, treatments, and time slots.
+// PLACEHOLDER DATA: replace with your real time slots. Branches and therapy prices come from the shared data files.
 // Branch names come from the shared branch data, so the pop-up matches the Locations page.
 const BRANCH_NAMES = BRANCHES.map((branch) => branch.name);
-const TREATMENTS = [
-  "Foot Reflexology — 60 min — $49",
-  "Molecular Hydrogen Therapy — 45 min — $69",
-  "Healthpod Session — 30 min — $39",
-];
 const TIME_SLOTS = ["09:00", "10:00", "11:00", "12:00", "14:00", "15:00", "16:00", "17:00", "18:00"];
 const COUNTRY_CODES = ["+1", "+44", "+91", "+92", "+971", "+880"];
 
@@ -71,7 +67,7 @@ export function BookingModal() {
     if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) next.email = "Enter a valid email address.";
 
     if (!text("branch")) next.branch = "Choose a branch.";
-    if (!text("treatment")) next.treatment = "Choose a treatment.";
+    if (!text("treatment")) next.treatment = "Choose a therapy.";
 
     const date = text("date");
     if (!date) next.date = "Choose a date.";
@@ -161,13 +157,17 @@ export function BookingModal() {
               </label>
 
               <label className="booking-field booking-wide">
-                <span>Treatment *</span>
+                <span>Therapy *</span>
                 <select name="treatment" defaultValue="">
                   <option value="" disabled>
-                    Choose a treatment
+                    Choose a therapy
                   </option>
-                  {TREATMENTS.map((t) => (
-                    <option key={t}>{t}</option>
+                  {THERAPY_GROUPS.map((group) => (
+                    <optgroup key={group.label} label={group.label}>
+                      {group.options.map((t) => (
+                        <option key={t}>{t}</option>
+                      ))}
+                    </optgroup>
                   ))}
                 </select>
                 {errors.treatment && <em>{errors.treatment}</em>}

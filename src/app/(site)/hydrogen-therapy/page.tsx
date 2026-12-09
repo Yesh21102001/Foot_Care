@@ -115,8 +115,8 @@ const FAQS = [
     a: "Human studies have reported promising findings, but evidence remains limited for many proposed applications. More large-scale clinical trials are required.",
   },
   {
-    q: "Can hydrogen therapy replace conventional medical treatment?",
-    a: "No. Molecular hydrogen therapy should not replace prescribed medication, established medical treatment, or professional medical advice.",
+    q: "Can hydrogen therapy replace conventional medical therapy?",
+    a: "No. Molecular hydrogen therapy should not replace prescribed medication, established medical therapy, or professional medical advice.",
   },
 ];
 
@@ -313,7 +313,7 @@ export default function HydrogenTherapy() {
         <div className="sv-benefits-inner">
           <h2>Benefits of Molecular Hydrogen Therapy</h2>
           <p className="hy-benefits-lead">
-            These are the potential benefits researchers are exploring. They are areas of study, not established treatment
+            These are the potential benefits researchers are exploring. They are areas of study, not established therapy
             claims.
           </p>
           <div className="sv-cards hy-three">
@@ -339,7 +339,7 @@ export default function HydrogenTherapy() {
               <li key={area}>{area}</li>
             ))}
           </ul>
-          <p className="hy-callout">These are areas of scientific investigation, not established treatment indications.</p>
+          <p className="hy-callout">These are areas of scientific investigation, not established therapy indications.</p>
         </div>
       </section>
 

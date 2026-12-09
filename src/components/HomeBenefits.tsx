@@ -1,6 +1,6 @@
 import { WellnessIcon } from "./icons/WellnessIcon";
 import { Photo } from "./Photo";
-// Home page: "Benefits of Foot Massage". Three benefits on each side of a foot photo set in an arch.
+// Home page: "Benefits of Foot Therapy". Three benefits on each side of a foot photo set in an arch.
 type Benefit = { icon: string; title: string; text: string };
 
 const LEFT: Benefit[] = [
@@ -33,8 +33,8 @@ export function HomeBenefits() {
   return (
     <section className="fb-section">
       <div className="fb-inner">
-        <span className="fb-kicker">Foot Massage</span>
-        <h2>Benefits of Foot Massage</h2>
+        <span className="fb-kicker">Foot Therapy</span>
+        <h2>Benefits of Foot Therapy</h2>
         <div className="fb-grid">
           <ul className="fb-list">
             {LEFT.map((item) => (

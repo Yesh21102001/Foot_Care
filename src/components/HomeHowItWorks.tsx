@@ -7,7 +7,7 @@ const STEPS = [
     number: "01",
     icon: "fas fa-spa",
     title: "Discover Our Services",
-    text: "Explore our massage, reflexology and wellness treatments.",
+    text: "Explore our reflexology and wellness therapies.",
     image: "/images/hiw-foot-massage.webp",
   },
   {

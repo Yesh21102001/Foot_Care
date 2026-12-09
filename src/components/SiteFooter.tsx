@@ -60,7 +60,7 @@ export function SiteFooter() {
                 <span className="brand-wordmark brand-wordmark-light">Foot Care</span>
               </Link>
               <p>
-                FOOT CARE brings together the art of massage therapy, traditional reflexology and carefully selected wellness
+                FOOT CARE brings together the art of therapy, traditional reflexology and carefully selected wellness
                 experiences in a calm, professional setting.
               </p>
               <a className="sf-phone" href={`tel:${PHONE.replace(/[^+\d]/g, "")}`}>

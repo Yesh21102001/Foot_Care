@@ -6,15 +6,15 @@ const SECTIONS: { title: string; paragraphs: string[]; highlight?: boolean }[] =
   {
     title: "Almond cream",
     paragraphs: [
-      "Our massage treatments use an almond-based massage cream rather than massage oils.",
-      "If you have a nut allergy or any known skin sensitivity, please tell our team before your treatment. Where a relevant allergy is known, we will not use the almond-based product — we will discuss a suitable alternative or, if none is available, we may be unable to proceed with the treatment.",
+      "Our massage therapies use an almond-based massage cream rather than massage oils.",
+      "If you have a nut allergy or any known skin sensitivity, please tell our team before your therapy. Where a relevant allergy is known, we will not use the almond-based product — we will discuss a suitable alternative or, if none is available, we may be unable to proceed with the therapy.",
     ],
   },
   {
     title: "Clothing & changing",
     paragraphs: [
-      "You may remain in clothing suitable for your selected treatment. If you are concerned that your own clothing may come into contact with massage cream, separate clean treatment clothing can be provided.",
-      "Our team will explain how to prepare for your treatment, and your privacy and appropriate coverage are respected at every step.",
+      "You may remain in clothing suitable for your selected therapy. If you are concerned that your own clothing may come into contact with massage cream, separate clean therapy clothing can be provided.",
+      "Our team will explain how to prepare for your therapy, and your privacy and appropriate coverage are respected at every step.",
     ],
   },
   {
@@ -24,7 +24,7 @@ const SECTIONS: { title: string; paragraphs: string[]; highlight?: boolean }[] =
   {
     title: "A curated experience",
     paragraphs: [
-      "Every session is thoughtfully designed around comfort, relaxation and attention to detail, from the treatment environment to the techniques used.",
+      "Every session is thoughtfully designed around comfort, relaxation and attention to detail, from the therapy environment to the techniques used.",
     ],
   },
   {
@@ -57,22 +57,22 @@ const SECTIONS: { title: string; paragraphs: string[]; highlight?: boolean }[] =
   {
     title: "Health disclosure & consent",
     paragraphs: [
-      "Before your treatment, please let our team know about any allergies, sensitivities, injuries, pregnancy, medical conditions, implanted electronic devices or other concerns that may affect whether a service is suitable for you.",
-      "Our services do not replace medical advice. If you are unsure whether a treatment is right for you, please consult a qualified healthcare professional first.",
+      "Before your therapy, please let our team know about any allergies, sensitivities, injuries, pregnancy, medical conditions, implanted electronic devices or other concerns that may affect whether a service is suitable for you.",
+      "Our services do not replace medical advice. If you are unsure whether a therapy is right for you, please consult a qualified healthcare professional first.",
     ],
   },
   {
     title: "Professional conduct & service boundaries",
     highlight: true,
     paragraphs: [
-      "FOOT CARE is a professional massage therapy and wellness establishment. Our services are strictly limited to the treatments listed on our official service menu.",
+      "FOOT CARE is a professional massage therapy and wellness establishment. Our services are strictly limited to the therapies listed on our official service menu.",
       "Inappropriate requests or conduct outside professional massage therapy will not be accepted, and our staff may end a session if boundaries are not respected.",
     ],
   },
   {
     title: "Hygiene & privacy",
     paragraphs: [
-      "Clean towels and treatment clothing are used for every guest. Treatment surfaces and reusable equipment are cleaned and disinfected between guests.",
+      "Clean towels and therapy clothing are used for every guest. Therapy surfaces and reusable equipment are cleaned and disinfected between guests.",
       "Appropriate draping and privacy are maintained throughout, and access to your personal information is restricted.",
     ],
   },
@@ -94,7 +94,7 @@ export default function GuestGuidelines() {
             <br />& Professional Care
           </h1>
           <p className="gg-intro">
-            At FOOT CARE, your comfort, dignity, privacy and wellbeing are at the heart of every experience. Our treatments are
+            At FOOT CARE, your comfort, dignity, privacy and wellbeing are at the heart of every experience. Our therapies are
             designed to offer a professional, relaxing and carefully curated massage therapy experience.
           </p>
         </div>

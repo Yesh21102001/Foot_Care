@@ -24,8 +24,8 @@ const questions = [
     a: "FOOT CARE uses almond-based massage cream. Inform the team before booking if you have a nut allergy or skin sensitivity.",
   },
   {
-    q: "Can I change into treatment clothing?",
-    a: "Separate clean treatment clothing may be provided if you prefer not to wear your own clothing. Confirm availability with the branch.",
+    q: "Can I change into therapy clothing?",
+    a: "Separate clean therapy clothing may be provided if you prefer not to wear your own clothing. Confirm availability with the branch.",
   },
   {
     q: "Will I be attended to by a same-gender therapist?",
@@ -33,7 +33,7 @@ const questions = [
   },
   {
     q: "Can reflexology cure a medical condition?",
-    a: "No. Reflexology is a complementary wellness practice, not a medical treatment. It should not replace diagnosis or care from a qualified healthcare professional.",
+    a: "No. Reflexology is a complementary wellness practice, not a medical therapy. It should not replace diagnosis or care from a qualified healthcare professional.",
   },
   {
     q: "What is the technology-assisted wellness assessment?",
@@ -45,7 +45,7 @@ const questions = [
   },
   {
     q: "How do I book a session?",
-    a: "Use the Book a session button to select a branch, treatment and preferred appointment time, then submit your contact details. The branch will contact you to confirm availability.",
+    a: "Use the Book a session button to select a branch, therapy and preferred appointment time, then submit your contact details. The branch will contact you to confirm availability.",
   },
   {
     q: "Can I walk in without an appointment?",
@@ -67,7 +67,7 @@ const questions = [
 
 export const metadata: Metadata = {
   title: "FAQ",
-  description: "Answers to common questions about booking, treatments and what to expect at Foot Care.",
+  description: "Answers to common questions about booking, therapies and what to expect at Foot Care.",
 };
 
 export default function Faq() {

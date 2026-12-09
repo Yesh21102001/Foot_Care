@@ -23,7 +23,7 @@ export function HomeHero() {
             <span className="hero-line">The Future</span>
             <span className="hero-line">of Relaxation</span>
           </h1>
-          <p className="hero-sub">AI-Enhanced Massage Therapy</p>
+          <p className="hero-sub">AI-Enhanced Therapy</p>
           <p>Where intelligent technology meets the art of human touch.</p>
           <div className="hero-actions">
             <BookingButton className="hero-btn hero-btn-primary">
@@ -33,7 +33,7 @@ export function HomeHero() {
               </span>
             </BookingButton>
             <Link href="/our-services" className="hero-btn hero-btn-ghost">
-              Explore Our Treatments
+              Explore Our Therapies
             </Link>
           </div>
         </div>

@@ -93,15 +93,15 @@ export default function AboutUs() {
           We explain what to expect, respect your preferences, and adjust to how you feel, so every session is
           comfortable from start to finish.
         </p>
-        <p>Fresh, separate treatment clothing is available for guests who need it.</p>
+        <p>Fresh, separate therapy clothing is available for guests who need it.</p>
       </PhotoBlock>
 
       {/* 3. Text left, photo right */}
       <PhotoBlock
         image="/images/about-recliners.webp"
         alt="Massage oil and a candle beside a foot massage"
-        kicker="Our treatments"
-        heading="Our Treatment Approach and Use of Almond Massage Cream"
+        kicker="Our therapies"
+        heading="Our Therapy Approach and Use of Almond Massage Cream"
         textFirst
       >
         <p>

@@ -22,9 +22,9 @@ export function WhoWeAre() {
         </div>
         <div className="who2-text">
           <span className="who2-kicker">Who We Are</span>
-          <h2>Massage that melts tension and restores balance</h2>
+          <h2>Therapy that melts tension and restores balance</h2>
           <p>
-            Our licensed therapists combine massage therapy and reflexology with a calm, personal approach. Every session is
+            Our licensed therapists combine therapy and reflexology with a calm, personal approach. Every session is
             shaped around your body, your goals and how you feel that day.
           </p>
           <ul className="who2-highlights">
