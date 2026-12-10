@@ -35,25 +35,34 @@ export default function Reflexology() {
         </p>
       </ServiceOverview>
 
-      {/* 02 — Map (dark section) */}
-      <section className="rx-section rx-dark">
-        <div className="container rx-map-split">
-          <div className="rx-map-text">
-            <h2 className="rx-h2">Traditional reflexology <em>map</em></h2>
-            <p className="rx-lead rx-lead-light">
-              The map shows the zones of the sole of the foot as they are described in traditional reflexology. These are
+      {/* 02 — Reflexology charts (light section): feet and hands */}
+      <section className="rx-section rx-charts">
+        <div className="container">
+          <div className="rx-charts-head">
+            <h2 className="rx-h2">Traditional reflexology <em>charts</em></h2>
+            <p className="rx-lead">
+              The charts show the zones of the feet and the hands as they are described in traditional reflexology. These are
               traditional associations, not proven anatomical connections.
             </p>
-            <p className="rx-zones-label">Zones shown on the chart</p>
-            <ul className="rx-zones">
-              {["Head & brain", "Eyes", "Ears", "Lungs", "Heart", "Liver", "Stomach", "Kidneys", "Digestive system", "Lower back"].map((z) => (
-                <li key={z}>{z}</li>
-              ))}
-            </ul>
           </div>
-          <figure className="rx-map-card">
-            <Photo sizes="(max-width: 900px) 100vw, 50vw" src="/images/reflexology-chart-transparent.webp" alt="Sole of the foot with numbered reflexology zones and their traditional associations" />
-          </figure>
+          <div className="rx-charts-grid">
+            <figure className="rx-chart-card">
+              <Photo
+                sizes="(max-width: 900px) 100vw, 560px"
+                src="/images/reflexology-chart-feet.webp"
+                alt="Foot reflexology chart: the soles of the right and left foot with the traditional reflexology zones labelled"
+              />
+              <figcaption>Foot chart</figcaption>
+            </figure>
+            <figure className="rx-chart-card">
+              <Photo
+                sizes="(max-width: 900px) 100vw, 560px"
+                src="/images/reflexology-chart-hands.webp"
+                alt="Hand reflexology chart: the palms of the right and left hand with the traditional reflexology zones labelled"
+              />
+              <figcaption>Hand chart</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 

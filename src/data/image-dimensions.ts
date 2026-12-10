@@ -26,6 +26,8 @@ export const IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
   "/images/intelligent-wellness-overview.webp": [1254, 1254],
   "/images/reflexology-chart-transparent.webp": [1174, 901],
   "/images/reflexology-room.webp": [1254, 1254],
+  "/images/reflexology-chart-feet.webp": [1254, 1254],
+  "/images/reflexology-chart-hands.webp": [1254, 1254],
   "/images/services/foot-reflexology-close.webp": [1579, 996],
   "/images/who-reception-2.webp": [1086, 1448],
 };
