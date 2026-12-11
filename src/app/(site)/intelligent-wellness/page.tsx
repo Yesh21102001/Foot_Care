@@ -57,9 +57,6 @@ export default function IntelligentWellness() {
           and easy to understand, it gives you a personalised overview of your assessment results, helping you become more aware
           of your wellness journey.
         </p>
-        <p>
-          <strong>Intelligent Wellness Screening: ₹250 (5–10 min)</strong>
-        </p>
       </ServiceOverview>
 
       <section className="br-section">
